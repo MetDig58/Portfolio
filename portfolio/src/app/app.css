@@ -1,0 +1,285 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #1f1f1f;
+  color: #f5f5f5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+html {
+  scroll-padding-top: 90px;
+}
+
+.header {
+  min-height: 30px;
+  padding-top: 50px;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #383838;
+  position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #1f1f1f;
+}
+
+.header nav {
+  display: flex;
+  justify-content: center;
+  gap: clamp(24px, 6vw, 72px)
+}
+
+.header nav a,
+.text-link {
+  color: #d0d0d0;
+  font-size: 18px;
+  font-weight: 600;
+  display: inline-flex;
+  text-decoration: none;
+  transition: transform 0.2s ease-in-out;
+}
+
+.header nav a:hover,
+.text-link:hover {
+  color: #a99cff;
+  transform: scale(1.2);
+}
+
+.hero {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.eyebrow {
+  color: #a99cff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.hero h1 {
+  margin: 12px 0;
+  font-size: clamp(42px, 7vw, 72px);
+  letter-spacing: -0.05em;
+}
+
+.hero h2 {
+  margin: 0 0 18px;
+  font-size: clamp(18px, 3vw, 25px);
+}
+
+.hero h2 span {
+  color: #b7adff;
+}
+
+.bio {
+  max-width: 620px;
+  color: #c4c4c4;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 18px;
+}
+
+.button {
+  padding: 12px 18px;
+  border-radius: 6px;
+  background: #a99cff;
+  color: #1f1f1f;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease-in-out;
+}
+
+.button:hover {
+  transform: scale(1.1);
+}
+
+.text-link {
+  color: #d0d0d0;
+  transition: transform 0.2s ease-in-out;
+  text-decoration: none;
+}
+
+.text-link:hover {
+  transform: scale(1.1);
+}
+
+.projects-section {
+  padding: 80px 0;
+  border-top: 1px solid #383838;
+  color: #f5f5f5;
+}
+
+.projects-section h2 {
+  margin: 0;
+  font-size: clamp(32px, 5vw, 48px);
+  letter-spacing: -0.04em;
+}
+
+.projects-section h2>span {
+  color: #a99cff;
+}
+
+.eyebrow,
+.project-type {
+  color: #a99cff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.projects-intro {
+  max-width: 500px;
+  margin: 12px 0 32px;
+  color: #aaa;
+  line-height: 1.6;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  padding: 14px;
+  border: 1px solid #393939;
+  border-radius: 16px;
+  background: #262626;
+}
+
+.project-art {
+  position: relative;
+  min-height: 220px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 26px;
+  border-radius: 10px;
+}
+
+.aupair-art {
+  background: linear-gradient(135deg, #332c64, #7563c9);
+}
+
+.pantry-art {
+  background: linear-gradient(135deg, #174b3a, #438b66);
+}
+
+.art-kicker,
+.art-caption {
+  color: #ffffffb8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.art-kicker {
+  position: absolute;
+  top: 20px;
+  left: 22px;
+}
+
+.art-caption {
+  position: absolute;
+  right: 22px;
+  bottom: 18px;
+}
+
+.art-title {
+  position: relative;
+  z-index: 1;
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+}
+
+.art-title span {
+  color: #c5f3d9;
+}
+
+.art-orbit {
+  position: absolute;
+  right: -40px;
+  bottom: -110px;
+  width: 240px;
+  height: 240px;
+  border: 1px solid #ffffff4d;
+  border-radius: 50%;
+  box-shadow: 0 0 0 24px #ffffff12, 0 0 0 48px #ffffff0d;
+}
+
+.ingredient-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.ingredient-pills span {
+  padding: 7px 10px;
+  border: 1px solid #ffffff55;
+  border-radius: 20px;
+  background: #ffffff1a;
+  color: white;
+  font-size: 12px;
+}
+
+.pantry-art-title {
+  font-size: clamp(26px, 4vw, 38px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.project-info {
+  padding: 20px 8px 8px;
+}
+
+.project-type {
+  margin: 0 0 10px;
+  color: #b7adff;
+  font-size: 10px;
+}
+
+.project-info h3 {
+  margin: 0 0 8px;
+  font-size: 23px;
+}
+
+.project-info>p:not(.project-type) {
+  min-height: 48px;
+  margin: 0 0 18px;
+  color: #b8b8b8;
+  line-height: 1.6;
+}
+
+.project-info a {
+  color: #c5f3d9;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.project-info a:hover {
+  color: white;
+}
+
+@media (max-width: 700px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
