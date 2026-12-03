@@ -1,0 +1,120 @@
+.contacts-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  padding: 100px 0;
+  border-top: 1px solid #383838;
+  align-items: start;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info .eyebrow {
+  color: #a99cff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.contact-info h2 {
+  margin: 0 0 24px 0;
+  font-size: clamp(42px, 5vw, 64px);
+  letter-spacing: -0.04em;
+}
+
+.contact-info p {
+  margin: 0 0 24px 0;
+  color: #aaa;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 400px;
+}
+
+.contact-info .location {
+  color: #f5f5f5;
+  margin-top: 16px;
+}
+
+.contact-info .location span {
+  color: #a99cff;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 16px 20px;
+  background: #1f1f1f;
+  border: 1px solid #393939;
+  border-radius: 8px;
+  color: #f5f5f5;
+  font: inherit;
+  font-size: 16px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 160px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #888;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #a99cff;
+  box-shadow: 0 0 0 2px #a99cff33;
+}
+
+.contact-form button {
+  padding: 16px;
+  border: none;
+  border-radius: 6px;
+  background: #a99cff;
+  color: #1f1f1f;
+  font: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out, background 0.2s ease-in-out;
+  margin-top: 8px;
+}
+
+.contact-form button:hover {
+  background: #b7adff;
+  transform: scale(1.02);
+}
+
+.contact-form button:active {
+  transform: scale(0.99);
+}
+
+.cloudflare-placeholder {
+  margin: 8px 0;
+}
+
+@media (max-width: 850px) {
+  .contacts-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 60px 0;
+  }
+
+  .contact-info p {
+    max-width: 100%;
+  }
+}

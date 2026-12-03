@@ -18,3 +18,7 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
 }
+
+.projects-section {
+  border-bottom: 1px solid #383838;
+}
