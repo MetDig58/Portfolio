@@ -1,0 +1,26 @@
+<div class="contacts-container">
+  <div class="contact-info">
+    <span class="eyebrow"> Let's talk</span>
+    <h2>Contact</h2>
+    <p>Have a question or a project in mind? Feel free to reach out.</p>
+    <p class="location">Location: <span>South Africa</span></p>
+  </div>
+
+  <div class="contact-form-wrapper">
+    <form class="contact-form">
+      <input type="text" name="name" placeholder="Name" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <textarea
+        name="message"
+        rows="6"
+        maxlength="300"
+        placeholder="Message"
+        required
+      ></textarea>
+
+      <div #turnstileContainer></div>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</div>
